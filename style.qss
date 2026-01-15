@@ -1,0 +1,97 @@
+QMainWindow {
+    background-color: white;
+}
+
+QWidget {
+    background-color: white;
+    color: black;
+}
+
+QPushButton {
+    background-color: #4a9ff5;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    min-width: 80px;
+    color: white;
+}
+
+QPushButton:hover {
+    background-color: #5ab0ff;
+}
+
+QPushButton:pressed {
+    background-color: #3a8ee5;
+}
+
+QLineEdit, QComboBox {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    color: black;
+    min-width: 150px;
+}
+
+QListWidget {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: black;
+}
+
+QListWidget::item {
+    padding: 8px;
+}
+
+QListWidget::item:selected {
+    background-color: #4a9ff5;
+    color: white;
+}
+
+QGroupBox {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-top: 15px;
+    background-color: white;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 3px;
+    color: black;
+}
+
+QTabWidget::pane {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+}
+
+QTabBar::tab {
+    background: #e6f2ff;
+    padding: 8px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: black;
+}
+
+QTabBar::tab:selected {
+    background: white;
+    color: black;
+}
+
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QMessageBox {
+    background-color: white;
+}
+
+QMessageBox QLabel {
+    color: black;
+}
